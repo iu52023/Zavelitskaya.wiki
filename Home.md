@@ -1,2 +1,2 @@
 Расписание:
-![](https://course.bmstu.ru/download/2916)
+![п](https://course.bmstu.ru/download/2916)
